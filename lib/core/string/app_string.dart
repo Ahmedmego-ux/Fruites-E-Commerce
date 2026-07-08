@@ -20,6 +20,7 @@ abstract class AppString {
   //png
   static String profileImage='assets/images/profile_image.png';
   static String offerImage='assets/images/offer.png';
+  static String watermelonImage='assets/images/watermelon.png';
 
 
 }

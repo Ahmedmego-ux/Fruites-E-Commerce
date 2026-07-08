@@ -29,7 +29,7 @@ class _RootState extends State<Root> {
   Widget build(BuildContext context) {
     
     return Scaffold(
-    
+    backgroundColor: Colors.white,
       body: IndexedStack(
         index: currentIndex,
         children:pages
