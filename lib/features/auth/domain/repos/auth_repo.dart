@@ -18,5 +18,10 @@ abstract class AuthRepo {
     });
 
      Future<Either<Failure,UserEntity>> logInWithGoogle();
+
+
+     Future<Either<Failure,void>> forgetpassword({
+    required String email,
+    });
     
 }

@@ -104,4 +104,45 @@ return Left(
     );
   }
   }
+  
+  @override
+  Future<Either<Failure, void>> forgetpassword({required String email}) async {
+     try {
+  await FirebaseAuth.instance.sendPasswordResetEmail(
+      email: email,
+    );
+    print("Reset email sent");
+    return right(null);
+} on FirebaseAuthException catch (e) {
+    switch (e.code) {
+      case 'invalid-email':
+        return left(
+          ServerFailure(message: 'The email address is not valid.'),
+        );
+
+      case 'user-not-found':
+        return left(
+          ServerFailure(message: 'No user found with this email.'),
+        );
+
+      case 'too-many-requests':
+        return left(
+          ServerFailure(
+            message: 'Too many requests. Please try again later.',
+          ),
+        );
+
+      default:
+        return left(
+          ServerFailure(
+            message: e.message ?? 'Something went wrong.',
+          ),
+        );
+    }
+  } catch (e) {
+    return left(
+      ServerFailure(message: e.toString()),
+    );
+  }
+  }
   }

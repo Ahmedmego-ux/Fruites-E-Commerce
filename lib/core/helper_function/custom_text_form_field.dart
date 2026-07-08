@@ -1,6 +1,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:fruit_ecommerce_app/core/constants/constant.dart';
 
 class CustomFormTextFormFeild extends StatelessWidget {
    CustomFormTextFormFeild({
@@ -9,16 +10,19 @@ class CustomFormTextFormFeild extends StatelessWidget {
        this.isPassword,
        this.ontapIcon, 
        this.validator,
-        this.controller, this.keyboardType,
+        this.controller, this.keyboardType, this.prefixIcon, this.prefixIconColor, 
   });
  
 final String hintText;
 final IconData? sufixIcon;
+final IconData? prefixIcon;
+final Color? prefixIconColor;
 final bool? isPassword;
 final VoidCallback? ontapIcon;
 final String? Function(String?)? validator;
 final TextEditingController? controller;
 final TextInputType? keyboardType;
+
   @override
   Widget build(BuildContext context) {
     return TextFormField(
@@ -29,13 +33,15 @@ final TextInputType? keyboardType;
      cursorColor: Color.fromARGB(255, 9, 9, 75),
      cursorHeight: 25,
       decoration: InputDecoration(
+        prefixIcon:Icon(prefixIcon,color: prefixIconColor,),
         suffixIcon: IconButton(onPressed: ontapIcon, icon:  Icon(sufixIcon,color: Color(0xff949D9E)),
          ),
         hintText: hintText,
         hintStyle: TextStyle(
           color: Color(0xff949D9E),
           fontSize: 13.r,
-          fontWeight: FontWeight.w700
+          fontWeight: FontWeight.w700,
+          fontFamily: fontFamily
         ),
         fillColor: Color(0xffF9FAFA),
         border: OutlineInputBorder(

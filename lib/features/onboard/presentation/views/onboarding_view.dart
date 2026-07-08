@@ -56,7 +56,7 @@ final PageController controller=PageController();
        child:   currentpage >=1?  Padding(
              padding:  EdgeInsets.symmetric(horizontal: 15.w,vertical: 48.h),
              child: InkWell(
-              onTap: () => Navigator.pushReplacementNamed(context, AppRoutes.loginView),
+              onTap: () => Navigator.pushReplacementNamed(context, AppRoutes.root),
                child: CustomButton(text: 'ابدا الان',),
              ),
            ):SizedBox())

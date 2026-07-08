@@ -57,7 +57,7 @@ class _LoginViewState extends State<LoginView> {
                     showSnackBar(context, message: 'Success login with google');
                     Navigator.pushNamedAndRemoveUntil(
                       context,
-                      AppRoutes.homeView,
+                      AppRoutes.root,
                       (Route) => false,
                     );
                   }

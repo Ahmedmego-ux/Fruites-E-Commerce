@@ -58,7 +58,7 @@ class _SingUpViewState extends State<SingUpView> {
                     );
                     Navigator.pushNamedAndRemoveUntil(
                       context,
-                      AppRoutes.homeView,
+                      AppRoutes.root,
                       (route) => false,
                     );
                   }

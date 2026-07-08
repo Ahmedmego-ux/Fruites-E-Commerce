@@ -13,4 +13,13 @@ abstract class AppString {
   static String changePasswordIcon='assets/svg/icons/change_password.svg';
 
 
+
+
+
+
+  //png
+  static String profileImage='assets/images/profile_image.png';
+  static String offerImage='assets/images/offer.png';
+
+
 }
