@@ -1,6 +1,7 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:fruit_ecommerce_app/core/constants/constant.dart';
 import 'package:fruit_ecommerce_app/core/routes/app_routes.dart';
 import 'package:fruit_ecommerce_app/core/routes/routes.dart';
 import 'package:fruit_ecommerce_app/core/services/get_it_service.dart';
@@ -28,6 +29,7 @@ class MyApp extends StatelessWidget {
       minTextAdapt: true,
      builder: (_, child) {
         return MaterialApp(
+          
           locale: const Locale('ar'),
       debugShowCheckedModeBanner: false,
       onGenerateRoute:onGenerateRoute,
@@ -39,6 +41,7 @@ class MyApp extends StatelessWidget {
       },
       
       theme: ThemeData(
+        fontFamily: fontFamily
       ),
       );
       

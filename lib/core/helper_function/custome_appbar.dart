@@ -7,12 +7,16 @@ import '../string/app_string.dart';
 
 class CustomAppBar extends StatelessWidget implements  PreferredSizeWidget {
   const CustomAppBar({
-    super.key, required this.screenName,
+    super.key, required this.screenName, this.actions,
   });
 final String screenName;
+final List<Widget>? actions;
   @override
   Widget build(BuildContext context) {
     return AppBar(
+      
+    
+      actions:actions,
       backgroundColor: Color(0xffFFFFFF),
       centerTitle: true,
       title: Text(screenName,
@@ -22,6 +26,7 @@ final String screenName;
         fontWeight: FontWeight.w700
       ),
       ),
+      
     
       leading: Center(child: InkWell(
         onTap: () => Navigator.pop(context),

@@ -28,17 +28,20 @@ class _RootState extends State<Root> {
   @override
   Widget build(BuildContext context) {
     
-    return Scaffold(
-    backgroundColor: Colors.white,
-      body: IndexedStack(
-        index: currentIndex,
-        children:pages
-        
+    return GestureDetector(
+      onTap: () => FocusScope.of(context).unfocus(),
+      child: Scaffold(
+      backgroundColor: Colors.white,
+        body: IndexedStack(
+          index: currentIndex,
+          children:pages
+          
+        ),
+        bottomNavigationBar: CustomNavigationBar(index: currentIndex, onItemTapped: (int value) =>setState(() {
+          currentIndex=value;
+        })
+        ,),
       ),
-      bottomNavigationBar: CustomNavigationBar(index: currentIndex, onItemTapped: (int value) =>setState(() {
-        currentIndex=value;
-      })
-      ,),
     );
   }
 }

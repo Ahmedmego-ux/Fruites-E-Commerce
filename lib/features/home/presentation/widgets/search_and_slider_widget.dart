@@ -4,6 +4,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:fruit_ecommerce_app/core/helper_function/custom_text_form_field.dart';
+import 'package:fruit_ecommerce_app/core/routes/routes.dart';
 
 class SearchAndSliderWidget extends StatelessWidget {
   const SearchAndSliderWidget({
@@ -18,6 +19,8 @@ class SearchAndSliderWidget extends StatelessWidget {
     return Column(
       children: [
         CustomFormTextFormFeild(
+          onTap: () => Navigator.pushNamed(context, AppRoutes.searchWidget),
+          readOnly: true,
           hintText: "ابحث عن ...",
           prefixIcon:   CupertinoIcons.search,
           prefixIconColor: Color(0xff1B5E37),

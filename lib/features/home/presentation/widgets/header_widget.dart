@@ -2,12 +2,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:fruit_ecommerce_app/core/constants/constant.dart';
+import 'package:fruit_ecommerce_app/core/routes/routes.dart';
 
 import '../../../../core/string/app_string.dart';
 
 class HeaderHomeWidgwt extends StatelessWidget {
   const HeaderHomeWidgwt({
-    super.key,
+    super.key, 
   });
 
   @override
@@ -38,7 +39,7 @@ class HeaderHomeWidgwt extends StatelessWidget {
                       color: Color(0xff949D9E),
                     ),),
                     SizedBox(height: 5.h,),
-                    Text('احمد مجدي',style: TextStyle(
+                    Text("احمد مجدي ",style: TextStyle(
                       fontSize: 16.r,
                       fontFamily: fontFamily,
                       fontWeight: FontWeight.w700,
@@ -52,7 +53,8 @@ class HeaderHomeWidgwt extends StatelessWidget {
               
               backgroundColor: Color(0xFFEFF8F1),
         
-              child: IconButton(onPressed: (){}, icon: Icon(Icons.notifications_none_rounded,color: Color(0xff1B5E37),)))
+              child: IconButton(onPressed: ()=>Navigator.pushNamed(context, AppRoutes.notificationView), icon: Icon(Icons.notifications_none_rounded,color: Color(0xff1B5E37),))
+              )
           ],
         ),
         SizedBox(height: 16.h,),

@@ -10,7 +10,7 @@ class CustomFormTextFormFeild extends StatelessWidget {
        this.isPassword,
        this.ontapIcon, 
        this.validator,
-        this.controller, this.keyboardType, this.prefixIcon, this.prefixIconColor, 
+        this.controller, this.keyboardType, this.prefixIcon, this.prefixIconColor, this.readOnly, this.onTap, 
   });
  
 final String hintText;
@@ -22,10 +22,14 @@ final VoidCallback? ontapIcon;
 final String? Function(String?)? validator;
 final TextEditingController? controller;
 final TextInputType? keyboardType;
+final bool? readOnly;
+final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
     return TextFormField(
+      onTap: onTap,
+      readOnly: readOnly ??false,
      keyboardType: keyboardType,
       controller:controller ,
       validator:validator ,

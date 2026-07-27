@@ -8,5 +8,8 @@ abstract class AppRoutes{
   static const String newPasswordView='/newPasswordView';
   static const String root='/root';
   static const String homeView='/homeView';
+  static const String bestProducts='/bestProducts';
+  static const String searchWidget='/searchWidget';
+  static const String notificationView='/notificationView';
 
 }
