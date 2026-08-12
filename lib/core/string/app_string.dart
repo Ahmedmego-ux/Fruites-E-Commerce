@@ -11,7 +11,10 @@ abstract class AppString {
   static String appleIcon='assets/svg/icons/apple_icon.svg';
   static String facebookIcon='assets/svg/icons/facebook_icon.svg';
   static String changePasswordIcon='assets/svg/icons/change_password.svg';
-  static String emptySearch='assets/images/empty_search.png';
+  static String swapHorizontal='assets/svg/icons/swap_horizontal.svg';
+  static String tag='assets/svg/icons/tag.svg';
+ 
+
 
 
 
@@ -22,6 +25,9 @@ abstract class AppString {
   static String profileImage='assets/images/profile_image.png';
   static String offerImage='assets/images/offer.png';
   static String watermelonImage='assets/images/watermelon.png';
+  static String emptySearch='assets/images/empty_search.png';
+   static String productBackground='assets/images/product_background.png';
+  
 
 
 }

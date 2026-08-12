@@ -11,5 +11,6 @@ abstract class AppRoutes{
   static const String bestProducts='/bestProducts';
   static const String searchWidget='/searchWidget';
   static const String notificationView='/notificationView';
+  static const String productDetailsView='/productDetailsView';
 
 }

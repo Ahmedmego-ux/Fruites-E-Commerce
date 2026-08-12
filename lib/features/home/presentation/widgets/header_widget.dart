@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:fruit_ecommerce_app/core/constants/constant.dart';
+import 'package:fruit_ecommerce_app/core/helper_function/notification_widget.dart';
 import 'package:fruit_ecommerce_app/core/routes/routes.dart';
 
 import '../../../../core/string/app_string.dart';
@@ -49,12 +50,7 @@ class HeaderHomeWidgwt extends StatelessWidget {
                 )
               ],
             ),
-            CircleAvatar(
-              
-              backgroundColor: Color(0xFFEFF8F1),
-        
-              child: IconButton(onPressed: ()=>Navigator.pushNamed(context, AppRoutes.notificationView), icon: Icon(Icons.notifications_none_rounded,color: Color(0xff1B5E37),))
-              )
+            NotificationWidget()
           ],
         ),
         SizedBox(height: 16.h,),

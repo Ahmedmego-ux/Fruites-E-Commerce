@@ -17,6 +17,7 @@ import 'package:fruit_ecommerce_app/features/home/presentation/widgets/best_prod
 import 'package:fruit_ecommerce_app/features/home/presentation/widgets/search_widget.dart';
 import 'package:fruit_ecommerce_app/features/notification/presentation/views/notification_view.dart';
 import 'package:fruit_ecommerce_app/features/onboard/presentation/views/onboarding_view.dart';
+import 'package:fruit_ecommerce_app/features/products/presentation/view/product_details.dart';
 import 'package:fruit_ecommerce_app/features/splash/presentation/views/splash_view.dart';
 import 'package:fruit_ecommerce_app/root.dart';
 
@@ -63,6 +64,8 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       return MaterialPageRoute(builder: (_)=>SearchWidget());
        case AppRoutes.notificationView:
       return MaterialPageRoute(builder: (_)=>NotificationView());
+       case AppRoutes.productDetailsView:
+      return MaterialPageRoute(builder: (_)=>ProductDetails());
 
     default:
       return MaterialPageRoute(
