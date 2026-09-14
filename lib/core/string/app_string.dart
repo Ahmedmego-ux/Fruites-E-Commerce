@@ -13,6 +13,10 @@ abstract class AppString {
   static String changePasswordIcon='assets/svg/icons/change_password.svg';
   static String swapHorizontal='assets/svg/icons/swap_horizontal.svg';
   static String tag='assets/svg/icons/tag.svg';
+  static String star='assets/svg/icons/star.svg';
+  static String calendar='assets/svg/icons/calendar.svg';
+  static String fire='assets/svg/icons/fire.svg';
+  static String organic='assets/svg/icons/organic.svg';
  
 
 

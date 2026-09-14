@@ -31,7 +31,7 @@ class ProductsView extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: CustomAppBar(
-        screenName: 'products',
+        screenName: 'المنتجات',
         actions: [
           Padding(
             padding: EdgeInsetsGeometry.directional(end: 16.w),
